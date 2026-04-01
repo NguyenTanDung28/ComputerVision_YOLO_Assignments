@@ -1,0 +1,19 @@
+# Bỏ qua môi trường ảo và thư viện
+.venv/
+__pycache__/
+
+# Bỏ qua các file sinh ra trong quá trình chạy YOLO
+runs/
+
+# Bỏ qua video test (nặng)
+*.mp4
+*.avi
+
+# Bỏ qua trọng số mô hình YOLO mặc định
+yolov8*.pt
+
+# Bỏ qua cấu hình editor
+.vscode/
+
+# Tùy chọn: Bỏ qua dataset nếu nó quá nặng
+dataset/

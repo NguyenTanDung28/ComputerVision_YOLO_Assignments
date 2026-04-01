@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['Dog Detection - v1 2025-01-06 9-56pm']
+
+roboflow:
+  workspace: deneme1-bmnoj
+  project: dog-detect-t0mry
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/deneme1-bmnoj/dog-detect-t0mry/dataset/1
